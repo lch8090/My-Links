@@ -1,0 +1,19 @@
+#!name = 拼多多打卡
+#!desc = 自动获取 CK，每日打卡 + 消费券点亮（由 Quantumult X 版转换，原作者 TG@ZenMoFiShi v1.2.0）
+#!author = ZenMoFiShi (Loon 转换)
+#!homepage = https://github.com/lch8090/My-Links
+#!date = 2026-12-22
+#!tag = 签到
+
+# 订阅链接：https://raw.githubusercontent.com/lch8090/My-Links/main/loon/pdddk.plugin
+# 使用说明：开启插件和 MitM，打开拼多多 → 百亿补贴会员页（打卡页）一次，自动获取 CK。
+# 之后每天 8:18 自动打卡；也可以在 Loon 脚本页手动运行 cron 任务测试。
+
+[Script]
+http-request ^https:\/\/m\.pinduoduo\.net\/ script-path=https://raw.githubusercontent.com/lch8090/My-Links/main/loon/pdddk-loon.js,tag=拼多多获取CK,requires-body=false,timeout=10,enable=true
+http-request ^https:\/\/api\.pinduoduo\.com\/api\/ script-path=https://raw.githubusercontent.com/lch8090/My-Links/main/loon/pdddk-loon.js,tag=拼多多获取CK,requires-body=false,timeout=10,enable=true
+http-request ^https:\/\/mobile\.yangkeduo\.com\/ script-path=https://raw.githubusercontent.com/lch8090/My-Links/main/loon/pdddk-loon.js,tag=拼多多获取CK,requires-body=false,timeout=10,enable=true
+cron "18 8 * * *" script-path=https://raw.githubusercontent.com/lch8090/My-Links/main/loon/pdddk-loon.js,tag=拼多多打卡,timeout=300,enable=true
+
+[MitM]
+hostname = m.pinduoduo.net, api.pinduoduo.com, mobile.yangkeduo.com
