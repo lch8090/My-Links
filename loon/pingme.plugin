@@ -1,0 +1,18 @@
+#!name = PingMe 签到+视频奖励
+#!desc = 自动获取 CK，每日签到 + 5 次视频奖励（由 Quantumult X 版转换，原作者 TG@ZenMoFiShi v1.0.1）
+#!author = ZenMoFiShi (Loon 转换)
+#!homepage = https://github.com/lch8090/My-Links
+#!date = 2026-12-25
+#!tag = 签到
+
+# 订阅链接：https://raw.githubusercontent.com/lch8090/My-Links/main/loon/pingme.plugin
+# 使用说明：开启插件和 MitM，打开 App「我的」页等余额加载完成，自动获取 CK。
+# 定时任务：每天 8:25 自动签到 + 5 次视频奖励；也可以在 Loon 脚本页手动运行 cron 任务测试。
+
+[Script]
+http-request ^https:\/\/api\.pingmeapp\.net\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) script-path=https://raw.githubusercontent.com/lch8090/My-Links/main/loon/pingme-loon.js,tag=PingMe获取CK,requires-body=true,timeout=10,enable=true
+http-response ^https:\/\/api\.pingmeapp\.net\/app\/getInviteCode script-path=https://raw.githubusercontent.com/lch8090/My-Links/main/loon/pingme-loon.js,tag=PingMe邀请码,requires-body=true,timeout=10,enable=true
+cron "25 8 * * *" script-path=https://raw.githubusercontent.com/lch8090/My-Links/main/loon/pingme-loon.js,tag=PingMe签到与5次视频,timeout=300,enable=true
+
+[MitM]
+hostname = api.pingmeapp.net
