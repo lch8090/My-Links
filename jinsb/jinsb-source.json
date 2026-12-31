@@ -1,0 +1,38 @@
+{
+  "name": "jinsb",
+  "identifier": "com.34306.jinsb.source",
+  "sourceURL": "https://raw.githubusercontent.com/lch8090/My-Links/main/jinsb/jinsb-source.json",
+  "iconURL": "https://github.com/34306.png",
+  "website": "https://github.com/34306/jinsb",
+  "tintColor": "1C1C1E",
+  "featuredApps": ["com.34306.jinsb"],
+  "apps": [
+    {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "subtitle": "iOS 27 SpringBoard tweaks without jailbreak",
+      "localizedDescription": "Inject tweaks into SpringBoard on iOS 27.0 - 27.2.1: NetHUD, 2nd, MilkyWay, Atria, Cylinder and more. Does not work in LiveContainer; install directly with a signing tool that keeps arm64e.",
+      "iconURL": "https://github.com/34306.png",
+      "tintColor": "1C1C1E",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.1.2",
+          "buildVersion": "1",
+          "date": "2026-12-31T11:48:39Z",
+          "localizedDescription": "Fix ClipLog keyboard freeze and SpringBoard restart on copy; log now hints if running in LiveContainer.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.2/jinsb.ipa",
+          "size": 3830075,
+          "minOSVersion": "26.5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
