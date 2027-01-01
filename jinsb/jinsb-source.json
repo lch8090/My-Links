@@ -5,7 +5,9 @@
   "iconURL": "https://github.com/34306.png",
   "website": "https://github.com/34306/jinsb",
   "tintColor": "1C1C1E",
-  "featuredApps": ["com.34306.jinsb"],
+  "featuredApps": [
+    "com.34306.jinsb"
+  ],
   "apps": [
     {
       "name": "jinsb",
@@ -18,6 +20,60 @@
       "category": "utilities",
       "screenshots": [],
       "versions": [
+        {
+          "version": "2.3.2",
+          "buildVersion": "1",
+          "date": "2026-12-31T22:20:58Z",
+          "localizedDescription": "KeyboardStyle: fixed keys not typing with Picture and Colour looks; picture now also covers the suggestions row.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+          "size": 3764999,
+          "minOSVersion": "26.5"
+        },
+        {
+          "version": "2.3.1",
+          "buildVersion": "1",
+          "date": "2026-12-31T21:05:12Z",
+          "localizedDescription": "KeyboardStyle: fixed 'The keyboard could not be prepared' which kept every look from working on some iPhones.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.1/jinsb.ipa",
+          "size": 3764559,
+          "minOSVersion": "26.5"
+        },
+        {
+          "version": "2.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-31T18:06:30Z",
+          "localizedDescription": "New tweaks (off by default): KeyboardStyle (black keyboard or picture/colour behind keys) and Fonts for SpringBoard.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.0/jinsb.ipa",
+          "size": 3764248,
+          "minOSVersion": "26.5"
+        },
+        {
+          "version": "2.2.2",
+          "buildVersion": "1",
+          "date": "2026-12-31T17:07:03Z",
+          "localizedDescription": "Fixed a respring when a tweak links two views after one was removed; Apps tab message fix for built-in apps.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.2/jinsb.ipa",
+          "size": 3722018,
+          "minOSVersion": "26.5"
+        },
+        {
+          "version": "2.2.1",
+          "buildVersion": "1",
+          "date": "2026-12-31T14:54:18Z",
+          "localizedDescription": "Possible fix for a random respring while tweaks that search views are on.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.1/jinsb.ipa",
+          "size": 3713937,
+          "minOSVersion": "26.5"
+        },
+        {
+          "version": "2.2",
+          "buildVersion": "1",
+          "date": "2026-12-31T13:26:23Z",
+          "localizedDescription": "Fixed injection failing after iOS emptied caches; new Shortcuts 'Inject' action; inject on launch option; Atria switches.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2/jinsb.ipa",
+          "size": 3708668,
+          "minOSVersion": "26.5"
+        },
         {
           "version": "2.1.2",
           "buildVersion": "1",
