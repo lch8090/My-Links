@@ -21,6 +21,33 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.6.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T09:00:08Z",
+          "localizedDescription": "Large sources up to 64 MB now work; search across all sources, one source and installed tweaks; clearer repo.json error messages.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+          "size": 4102203,
+          "minOSVersion": "26.5"
+        },
+        {
+          "version": "2.5.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T08:31:02Z",
+          "localizedDescription": "ClipLog paste-permission setting; names the script tweak if SpringBoard crashes; source updates and Update All.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.5.0/jinsb.ipa",
+          "size": 4084382,
+          "minOSVersion": "26.5"
+        },
+        {
+          "version": "2.4.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T05:08:17Z",
+          "localizedDescription": "2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed until respring; MilkyWay keyboard in windows works.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+          "size": 3972490,
+          "minOSVersion": "26.5"
+        },
+        {
           "version": "2.3.2",
           "buildVersion": "1",
           "date": "2026-12-31T22:20:58Z",
